@@ -1,0 +1,36 @@
+# 🐾 Pet Activity Tracker
+
+A responsive micro-app for pet owners to log activities, view daily summaries, and chat with an AI-style assistant that remembers context.  
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** React (Vite), TypeScript, TailwindCSS  
+- **Backend:** Node.js, Express, TypeScript  
+- **Data:** In-memory storage (arrays/objects, no DB)  
+
+---
+
+## 🚀 Run Steps
+
+1. **Clone repo**
+   ```bash
+   git clone <your-repo-url> pet-activity-tracker
+   cd pet-activity-tracker
+
+
+**Backend (server)**
+cd server
+npm install
+npm run dev
+
+
+**Frontend (client)**
+cd ../client
+npm install
+npm run dev
+
+**Trade-offs**
+Data is ephemeral (lost on restart) since no DB is used.
+AI chatbot is rule-based/contextual, not a real ML model.
+Minimal features prioritized over full persistence and advanced auth.
